@@ -1,0 +1,8 @@
+{
+  "name": "AI Toán Pro: LĂNG TRỤ ĐỨNG TAM GIÁC \u0026 TỨ GIÁC ",
+  "description": "Khám phá lăng trụ đứng qua mô hình 3D, hoạt cảnh khai triển và câu hỏi tương tác sinh động lớp 8.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
